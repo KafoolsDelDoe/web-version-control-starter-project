@@ -13,3 +13,6 @@ Thumbs.db
 
 # VS Code local settings
 .vscode/
+db.sqlite3
+# Ignore local Django database
+db.sqlite 
